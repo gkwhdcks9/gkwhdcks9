@@ -6,7 +6,7 @@
 
 [전처리](#prepare) · [탐색적 분석](#explore) · [결과 해석](#interpret) · [프로젝트 6개](#projects)
 
-## 분석 과정에서 제가 확인하는 것
+## 저는 이렇게 분석합니다
 
 <a id="prepare"></a>
 
