@@ -2,6 +2,8 @@
 
 **사용자가 언제 돌아오고, 요금 표시 방식에 따라 매출이 어떻게 달라지는지 분석합니다.** 컴퓨터공학을 전공했고, Python과 SQL로 사용자 행동을 분석하며 Tableau와 Looker Studio로 대시보드를 만듭니다.
 
+**[포트폴리오 웹사이트 보기 ↗](https://gkwhdcks9.github.io/gkwhdcks9/)**
+
 [전처리](#prepare) · [탐색적 분석](#explore) · [결과 해석](#interpret) · [프로젝트 6개와 개인 기여](#projects)
 
 ## 저는 이렇게 분석합니다
